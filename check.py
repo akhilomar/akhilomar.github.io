@@ -57,6 +57,14 @@ with sync_playwright() as p:
     away = page.evaluate("[...document.querySelectorAll('a[href^=http], a[href$=\".pdf\"]')].filter(a => a.target != '_blank').map(a => a.href)")
     assert not away, f"leaves the site in the same tab: {away}"
 
+    person = page.evaluate("JSON.parse(document.querySelector('script[type=\"application/ld+json\"]').textContent).mainEntity")
+    assert person["name"] == "Akhil Omar"
+    root = pathlib.Path(__file__).parent
+    base = page.get_attribute("link[rel=canonical]", "href")
+    for url in (page.get_attribute("meta[property='og:image']", "content"), person["image"]):
+        assert url.startswith(base) and (root / url[len(base):]).is_file(), url
+    assert f"<loc>{base}</loc>" in (root / "sitemap.xml").read_text() and base in (root / "robots.txt").read_text()
+
     broken = page.evaluate("[...document.querySelectorAll('a[href^=\"#\"]')].filter(a => !document.querySelector(a.hash)).map(a => a.hash)")
     assert not broken, broken
     if shots:

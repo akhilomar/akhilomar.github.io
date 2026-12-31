@@ -181,6 +181,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .sheet dd { margin: 0; }
 .certs span { color: #51617f; }
 
+/* Quick answers */
+.answers { padding-top: 170px; }
+.answers > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 48px 72px; max-width: 1000px; margin: 72px auto 0; }
+.answers h3 { font-size: 1.5rem; letter-spacing: -.02em; }
+.answers p { margin-top: 10px; }
+
 /* Footer and chat */
 footer { padding: 190px 0 48px; }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-top: 130px; }
