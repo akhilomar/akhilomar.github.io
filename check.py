@@ -70,7 +70,7 @@ with sync_playwright() as p:
     if shots:
         page.screenshot(path=shots / f"{mode}-full.png", full_page=True)
     page.get_by_role("link", name="Quick answers").click()
-    assert page.locator(".answers h2").count() == 6
+    assert page.locator(".answers h2").count() == 8
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "answers page scrolls sideways"
     shot("answers")
     page.get_by_role("link", name="Back to portfolio").click()

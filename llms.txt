@@ -1,6 +1,6 @@
 # Akhil Omar
 
-> Data & AI Engineer in Noida, India, with 5+ years building governed Lakehouse platforms on Azure Databricks, Azure Data Factory and Unity Catalog for BP (via Infosys) and Nestlé (via TCS).
+> Senior data engineer (Data & AI Engineer) in Noida, India, with 5+ years building governed Lakehouse platforms on Azure Databricks, Azure Data Factory and Unity Catalog for BP (via Infosys) and Nestlé (via TCS).
 
 - Core stack: Azure Databricks, Azure Data Factory, Delta Lake, Unity Catalog, PySpark, Python, SQL
 - Certifications: Azure Data Engineer Associate (DP-203), Azure Fundamentals (AZ-900), Oracle SQL
