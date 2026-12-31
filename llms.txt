@@ -9,6 +9,7 @@
 ## Links
 
 - [Portfolio](https://akhilomar.github.io/): projects, experience and full CV
+- [For recruiters](https://akhilomar.github.io/hire.html): experience, stack, results and certifications for hiring teams
 - [Quick answers](https://akhilomar.github.io/answers.html): short facts about skills, employers, results and certifications
 - [Resume PDF](https://akhilomar.github.io/Akhil_Resume_Updated.pdf)
 - [LinkedIn](https://www.linkedin.com/in/akhilomar/)

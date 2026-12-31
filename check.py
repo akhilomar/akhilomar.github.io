@@ -75,6 +75,12 @@ with sync_playwright() as p:
     shot("answers")
     page.get_by_role("link", name="Back to portfolio").click()
     assert page.locator("#journey").count() == 1
+    page.get_by_role("link", name="For recruiters").click()
+    assert page.locator("a[href$='.pdf']").is_visible()
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "recruiter page scrolls sideways"
+    shot("hire")
+    if shots:
+        page.screenshot(path=shots / f"{mode}-hirefull.png", full_page=True)
     assert not errors, errors
     browser.close()
 print(mode, "ok")

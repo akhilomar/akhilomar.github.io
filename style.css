@@ -186,12 +186,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 main:has(.answers) + footer { padding-top: 90px; }
 .answers > div { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 48px 72px; max-width: 1000px; margin: 72px auto 0; }
 .answers h2 { font-size: 1.5rem; letter-spacing: -.02em; }
-.answers p { margin-top: 10px; }
+.answers article p { margin-top: 10px; }
 
 /* Footer and chat */
 footer { padding: 190px 0 48px; }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-top: 130px; }
-.foot a { margin-right: 24px; } .foot a:last-child { margin: 0; }
+.foot a { display: inline-block; margin-right: 24px; } .foot a:last-child { margin: 0; }
 #chat { position: fixed; inset: auto 24px 24px auto; width: min(390px, 100vw - 32px); max-height: min(640px, 100svh - 48px); padding: 0; border: 1px solid var(--sky); border-radius: 20px; background: #15233f; color: var(--text); overflow: auto; box-shadow: 0 24px 70px #000a; opacity: 0; translate: 0 30px; transition: opacity .25s, translate .25s; }
 #chat:popover-open { opacity: 1; translate: 0 0; }
 @starting-style { #chat:popover-open { opacity: 0; translate: 0 30px; } }
